@@ -4,7 +4,8 @@
     "version": "1.0.0",
     "description": "Automatically removes Reddit's ?tl= translation parameter so you can always read posts in their original language.",
     "permissions": [
-        "declarativeNetRequest"
+        "declarativeNetRequest",
+        "storage"
     ],
     "host_permissions": [
         "*://*.reddit.com/*"
@@ -26,7 +27,6 @@
         "48": "icons/icon48.png",
         "128": "icons/icon128.png"
     },
-    "options_page": "options.html",
     "action": {
         "default_title": "No Reddit Translate",
         "default_popup": "popup.html"
