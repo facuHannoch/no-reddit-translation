@@ -1,0 +1,32 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f0f0f;
+  color: #e4e4e4;
+  text-align: center;
+  width: 320px;
+  margin: 0;
+  padding: 1.2rem;
+}
+
+h1 {
+  color: #ff4500;
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+a.btn {
+  display: inline-block;
+  background-color: #ff4500;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.2s;
+}
